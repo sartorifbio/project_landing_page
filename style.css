@@ -1,0 +1,241 @@
+/* Importar diretamente no CSS, pode deixar a página mais lenta */
+/* @import url('https://googleapis.com'); */
+
+html {
+    box-sizing: border-box;
+}
+
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    font-family: "Roboto", sans-serif;
+    margin: 0;
+
+}
+
+img{
+    width: 200px;
+    height: 200px;
+}
+
+ul{
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+}
+
+a{
+    text-decoration: none;
+    color:#E5E7EB;
+    font-size: 18px;
+}
+
+h1{
+    color:#F9FAF8;
+    font-size: 48px;
+    font-weight: 900;
+    margin-bottom: 0;
+}
+
+h2{
+    color: #1F2937;
+    font-weight: 900;
+    font-size: 36px;
+}
+
+p{
+    margin-top: 0;
+    font-size: 18px;
+}
+
+button{
+    background: #3882F6;
+    font-size: 18px;
+    color: #E5E7EB;
+    border-radius: 5px;
+    padding: 5px 30px 5px 30px;
+    border: 0;
+    font-weight:800;
+}
+
+.header{
+    display: flex;
+    flex-direction: column;
+    background: #1F2937;
+    padding-bottom: 100px;
+    
+}
+
+.logo{
+    color: #F9FAF8;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.text-header{
+    color:#E5E7EB;
+    font-size: 18px;
+}
+
+.header-top{
+    flex: 1;
+    display: flex; 
+    justify-content: space-between;
+    margin-top: 10px;
+    margin-left: 200px;
+    margin-right: 200px; 
+}
+
+.header-bottom{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    margin-left: 200px;
+    margin-right: 200px;
+    gap: 50px;
+    
+}
+
+.title {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;    
+    align-self: self-end;
+}
+
+.image-header{
+    display: flex;
+    height: 200px;
+    width: 100%;
+   
+}
+
+.image-header img{
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-left: 200px;
+    margin-right: 200px ;
+}
+
+.subtext{
+    display: flex;
+    flex: 1;
+    align-items: center;
+    gap: 10px;
+    padding: 0px 50px 150px 50px;    
+}
+
+.img{
+    border: 3px solid #3882F6;
+    border-radius: 20px;
+}
+
+.frame{
+    text-align: center;   
+}
+
+.citation{
+    background: #E5E7EB;
+    display: flex;
+    flex-direction: column;
+    padding: 50px 200px 50px 200px;     
+}
+
+.p-citation{
+    font-size: 36px;
+    font-weight: 300;
+    color: #1F2937;
+    margin-bottom: 0;
+    padding: 0px 50px 0px 50px; 
+}
+
+.author{
+    margin-top: 0;
+    display: flex;
+    flex: 1;
+    justify-content: flex-end;
+    padding: 0px 50px 0px 50px;
+}
+
+.action{
+    margin: 100px 200px 100px 200px;
+    background: #E5E7EB;
+}
+
+.call{
+    display: flex;
+    background: #3882F6;
+    border-radius: 5px;
+    color:#E5E7EB ;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0px 50px 0px;
+}
+
+.p-call{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    height: 100%;
+}
+
+.button-call{
+    display: flex;
+    flex: 1;
+    justify-content: center;
+}
+
+.sign-up{
+    border: 2px solid #E5E7EB;
+}
+
+.p-call p{
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 50px;
+    margin-right: 50px;
+    width: 100%;
+}
+
+.line-1{
+    font-weight: 800;
+}
+
+.line-2{
+    flex-grow: 1;
+    font-size: small;
+}
+
+.footer{
+    display: flex;
+    background: #1F2937;
+    align-items: center;
+    justify-content: center;
+    color:#E5E7EB;
+    padding: 20px;
+}
+
+.footer p{
+    margin:0;
+}
+
+
+
+
+
+
+
